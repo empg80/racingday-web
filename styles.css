@@ -97,6 +97,8 @@ h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(2,4,9,.9);padding:4vw}
 .modal[hidden]{display:none}
 .modal video{width:min(1200px,92vw);max-height:84vh;border-radius:12px;background:#000;box-shadow:0 0 80px rgba(40,190,255,.25)}
+.modal__frame{width:min(1200px,92vw);aspect-ratio:16/9;border:0;border-radius:12px;background:#000;box-shadow:0 0 80px rgba(40,190,255,.25)}
+.modal video[hidden]{display:none}
 .modal__x{position:absolute;top:18px;right:22px;font-size:26px;color:#fff;background:none;border:0;cursor:pointer}
 /* reveal */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}

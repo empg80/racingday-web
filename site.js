@@ -48,3 +48,15 @@ addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) cl
 
 // El vídeo de portada se pausa si el usuario prefiere menos movimiento
 if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelector(".hero__video")?.pause();
+
+// Vídeos de YouTube: se carga el reproductor solo al pulsar (la página pesa menos)
+document.querySelectorAll("[data-yt]").forEach((b) => b.addEventListener("click", () => {
+  mv.removeAttribute("src"); mv.hidden = true;
+  const f = document.createElement("iframe");
+  f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.className = "modal__frame";
+  modal.append(f); modal.hidden = false;
+}));
+const stopYT = () => { modal.querySelector(".modal__frame")?.remove(); mv.hidden = false; };
+modal.addEventListener("click", (e) => { if (e.target === modal || e.target.classList.contains("modal__x")) stopYT(); });
+addEventListener("keydown", (e) => { if (e.key === "Escape") stopYT(); });
