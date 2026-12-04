@@ -1,0 +1,10 @@
+RACING DAY SIMRACING - web estática (sin build, sin dependencias)
+
+Netlify: sube esta carpeta a un repo (p. ej. racingday-web) -> Netlify "Import from Git" -> Build command: vacío, Publish directory: /
+
+Cambios habituales:
+- Discord: en site.js, línea DISCORD_URL = "..." (vacío = botón "Próximamente").
+- Nombre: título en index.html (<title>, h1 del hero, og:title).
+- Vídeos: assets/video/*.mp4 pesan ~20 MB. Cuando los subas a YouTube, sustituye los data-video por el enlace/embed y borra los mp4 del repo.
+- Liveries: sección #skins en index.html (hoy "Próximamente").
+Fuentes Barlow (licencia SIL OFL) incluidas en local.

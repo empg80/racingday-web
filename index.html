@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racing Day Simracing · iFuel, iRacing Optimizer y más</title>
+<meta name="description" content="Herramientas gratuitas para pilotos de iRacing: iFuel (combustible, estrategia, spotter y Pit Clear Air) e iRacing Optimizer. Vídeos, directos y comunidad de Racing Day.">
+<meta property="og:title" content="Racing Day Simracing">
+<meta property="og:description" content="iFuel, iRacing Optimizer, liveries, directos y comunidad.">
+<meta property="og:image" content="assets/img/poster-teaser.jpg">
+<link rel="icon" href="assets/img/opt-logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#inicio" aria-label="Racing Day Simracing"><img src="assets/img/logo-racing-day.png" alt="Racing Day"></a>
+  <nav class="nav__links">
+    <a href="#ifuel">iFuel</a>
+    <a href="#optimizer">iRacing Optimizer</a>
+    <a href="#skins">Liveries</a>
+    <a href="#comunidad">Comunidad</a>
+  </nav>
+  <a class="btn btn--sm" href="https://www.youtube.com/@RacingDaySimracing" target="_blank" rel="noopener">YouTube</a>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <video class="hero__video" autoplay muted loop playsinline poster="assets/img/poster-teaser.jpg" aria-hidden="true">
+    <source src="assets/video/teaser.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <p class="eyebrow">Simracing · Carreras · Directos</p>
+    <h1><span>Racing Day</span> Simracing</h1>
+    <p class="lead">Herramientas gratuitas hechas por un piloto para pilotos de iRacing: combustible, estrategia, spotter, análisis y optimización.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#ifuel">Descubre iFuel</a>
+      <a class="btn btn--ghost" href="#optimizer">iRacing Optimizer</a>
+      <button class="btn btn--ghost" data-video="assets/video/teaser.mp4" type="button">▶ Ver teaser</button>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#ifuel" aria-label="Bajar"><span></span></a>
+</section>
+
+<section class="section" id="ifuel">
+  <div class="wrap">
+    <div class="app-head reveal">
+      <div>
+        <p class="eyebrow">App para iRacing · Windows</p>
+        <h2>iFuel</h2>
+        <p class="lead">Overlay de combustible y estrategia. Lee la telemetría de iRacing en local, sin cuentas ni nada que modifique el simulador.</p>
+      </div>
+      <div class="app-head__cta">
+        <a class="btn" href="https://github.com/empg80/iFuel/releases" target="_blank" rel="noopener">⬇ Descargar</a>
+        <a class="btn btn--ghost" href="https://github.com/empg80/iFuel" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <div class="tabs reveal" role="tablist" id="tabs-ifuel">
+      <button role="tab" aria-selected="true" data-i="0">Layout libre</button>
+      <button role="tab" aria-selected="false" data-i="1">Pit Clear Air</button>
+      <button role="tab" aria-selected="false" data-i="2">Pitboard</button>
+      <button role="tab" aria-selected="false" data-i="3">Spotter</button>
+      <button role="tab" aria-selected="false" data-i="4">Banderas</button>
+      <button role="tab" aria-selected="false" data-i="5">Análisis</button>
+      <button role="tab" aria-selected="false" data-i="6">Replay</button>
+    </div>
+
+    <div class="stage reveal">
+      <div class="stage__media" id="stage-ifuel">
+        <img src="assets/img/ifuel-layout.webp" alt="iFuel en layout libre" class="on">
+        <img src="assets/img/ifuel-pca.webp" alt="Pit Clear Air: esperar, boxes con aire limpio y tráfico" loading="lazy">
+        <img src="assets/img/ifuel-pitboard.webp" alt="Pitboard de estrategia" loading="lazy">
+        <img src="assets/img/ifuel-spotter.webp" alt="Frases del spotter por voz" loading="lazy">
+        <img src="assets/img/ifuel-flags.webp" alt="Widget de banderas" loading="lazy">
+        <img src="assets/img/ifuel-analisis.webp" alt="Análisis de vueltas" loading="lazy">
+        <img src="assets/img/ifuel-replay.webp" alt="Diseños de replay" loading="lazy">
+      </div>
+      <div class="stage__text" id="text-ifuel">
+        <div class="on"><h3>Widgets sueltos sobre el juego</h3><p>Combustible, relative, standings, piloto, meteo, neumáticos y dashboard en un overlay transparente. Colócalos donde quieras, incluso en <b>triple pantalla</b>, y se ven solo cuando estás en el coche.</p></div>
+        <div><h3>Pit Clear Air <span class="tag">Nuestro widget estrella</span></h3><p>¿En qué vuelta entro a boxes para salir sin tráfico? Proyecta dónde saldrías, hace avanzar al resto de coches a su ritmo y cuenta cuántos quedarían a tu alrededor. Te dice si parar ahora o esperar.</p></div>
+        <div><h3>Pitboard para tu segunda pantalla</h3><p>Standings, estado de parada, combustible, neumáticos, planificador de resistencia y dashboard de volante en una vista pensada para un monitor aparte.</p></div>
+        <div><h3>Spotter por voz integrado</h3><p>Avisa de coches a los lados, banderas azules y amarillas, combustible crítico, ventana de parada y lluvia. Frases editables y silenciado en boxes.</p></div>
+        <div><h3>Banderas y avisos de pista</h3><p>Amarilla con distancia y tiempo, debris y bandera azul indicando qué coche te dobla y en cuántos segundos.</p></div>
+        <div><h3>Análisis de vueltas</h3><p>Abre tus archivos .ibt: mapa del circuito con cada curva, tiempo perdido por curva, comparación con otro piloto y consejos para la vuelta óptima.</p></div>
+        <div><h3>Replay y retransmisión</h3><p>Tres diseños y seis paletas para tus streams. Ventana propia o URL para OBS, con los datos del piloto en cámara.</p></div>
+      </div>
+    </div>
+
+    <div class="grid3 reveal">
+      <article class="card"><b>Gratuito</b><p>Sin cuentas ni registro. Lee la telemetría de iRacing en tu equipo.</p></article>
+      <article class="card"><b>Para carreras largas</b><p>Plan de paradas por stints, reparto de pilotos y combustible a repostar.</p></article>
+      <article class="card"><b>En desarrollo activo</b><p>Se publica en Releases de GitHub, con aviso de nuevas versiones dentro de la app.</p></article>
+    </div>
+
+    <div class="video-card reveal">
+      <button class="video-card__btn" data-video="assets/video/explicativo-ifuel.mp4" type="button" aria-label="Ver el vídeo explicativo de iFuel">
+        <img src="assets/img/poster-explicativo.jpg" alt="" loading="lazy"><span class="play">▶</span>
+      </button>
+      <div><h3>Vídeo explicativo de iFuel</h3><p>Un recorrido de menos de 3 minutos por layouts, widgets, spotter, Pitboard, análisis y opciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="optimizer">
+  <div class="wrap">
+    <div class="app-head reveal">
+      <div>
+        <p class="eyebrow">App para iRacing · Windows</p>
+        <h2><img class="inl" src="assets/img/opt-logo.png" alt=""> iRacing Optimizer</h2>
+        <p class="lead">Lee tu configuración de iRacing y de tu equipo, graba una sesión y te dice <b>qué te limita</b> (CPU, GPU o el tope de FPS) con valores concretos para los .ini. Siempre con copia de seguridad.</p>
+      </div>
+      <div class="app-head__cta">
+        <a class="btn" href="https://github.com/empg80/iRacing-Optimizer/releases" target="_blank" rel="noopener">⬇ Descargar</a>
+        <a class="btn btn--ghost" href="https://github.com/empg80/iRacing-Optimizer" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <div class="tabs reveal" role="tablist" id="tabs-opt">
+      <button role="tab" aria-selected="true" data-i="0">Análisis</button>
+      <button role="tab" aria-selected="false" data-i="1">Sistema</button>
+      <button role="tab" aria-selected="false" data-i="2">FOV</button>
+      <button role="tab" aria-selected="false" data-i="3">Perfiles</button>
+    </div>
+    <div class="stage reveal">
+      <div class="stage__media" id="stage-opt">
+        <img src="assets/img/opt-analisis.webp" alt="Análisis y recomendaciones" class="on">
+        <img src="assets/img/opt-sistema.webp" alt="Chequeo del sistema" loading="lazy">
+        <img src="assets/img/opt-fov.webp" alt="Calculadora de FOV para triples" loading="lazy">
+        <img src="assets/img/opt-perfiles.webp" alt="Perfiles de configuración" loading="lazy">
+      </div>
+      <div class="stage__text" id="text-opt">
+        <div class="on"><h3>Qué te limita y qué cambiar</h3><p>Graba una carrera y obtén FPS medios, 1 % y 0,1 % lows, qué factor te limita y una lista de cambios priorizados que aplicas con un botón.</p></div>
+        <div><h3>Chequeo del sistema</h3><p>Revisa RAM con perfil EXPO/XMP, BIOS, Resizable BAR, líneas PCIe, frecuencia de pantalla y ajustes de Windows antes de tocar iRacing.</p></div>
+        <div><h3>FOV para monitor, triples y curvos</h3><p>Calculadora visual con las mismas medidas que iRacing: dibuja tu puesto visto desde arriba y calcula el ángulo ideal de los laterales.</p></div>
+        <div><h3>Perfiles y comparación</h3><p>Perfiles de partida (rendimiento, equilibrado, calidad) y los tuyos propios para alternar entre monitor y VR. Compara una sesión con otra.</p></div>
+      </div>
+    </div>
+    <div class="grid3 reveal">
+      <article class="card"><b>Medición real</b><p>Con PresentMon opcional obtienes lows reales y tirones de milisegundos, con su posición en la vuelta.</p></article>
+      <article class="card"><b>Seguro</b><p>Sin permisos de administrador, solo toca los .ini de iRacing y guarda siempre una copia antes.</p></article>
+      <article class="card"><b>Español e inglés</b><p>La interfaz sigue el idioma de Windows. Sin instalación: descarga y ejecuta.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skins">
+  <div class="wrap narrow reveal">
+    <p class="eyebrow">Trading Paints</p>
+    <h2>Liveries y skins</h2>
+    <p class="lead">Diseños de pinturas para iRacing con la identidad de Racing Day. Muy pronto aquí: galería, plantillas y cómo conseguirlas en Trading Paints.</p>
+    <div class="soon"><span>Próximamente</span></div>
+  </div>
+</section>
+
+<section class="section section--alt" id="comunidad">
+  <div class="wrap">
+    <div class="narrow reveal">
+      <p class="eyebrow">Síguenos</p>
+      <h2>Carreras, directos y comunidad</h2>
+      <p class="lead">Vídeos de simracing, retransmisiones en directo y un espacio para hablar de coches, setups y de las apps.</p>
+    </div>
+    <div class="channels reveal">
+      <a class="ch ch--yt" href="https://www.youtube.com/@RacingDaySimracing" target="_blank" rel="noopener"><b>YouTube</b><span>@RacingDaySimracing</span><em>Vídeos y tutoriales</em></a>
+      <a class="ch ch--tw" href="https://www.twitch.tv/racing_day" target="_blank" rel="noopener"><b>Twitch</b><span>racing_day</span><em>Directos</em></a>
+      <a class="ch ch--kick" href="https://kick.com/racingdaysimracing" target="_blank" rel="noopener"><b>Kick</b><span>racingdaysimracing</span><em>Directos</em></a>
+      <a class="ch ch--dc" id="discord" href="#comunidad" data-soon="true"><b>Discord</b><span>Próximamente</span><em>Comunidad, soporte y skins</em></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/img/logo-racing-day.png" alt="Racing Day">
+  <p>© Racing Day Simracing · iFuel e iRacing Optimizer son proyectos independientes y no están afiliados a iRacing.com Motorsport Simulations.</p>
+  <p><a href="https://github.com/empg80/iFuel" target="_blank" rel="noopener">iFuel en GitHub</a> · <a href="https://github.com/empg80/iRacing-Optimizer" target="_blank" rel="noopener">iRacing Optimizer en GitHub</a></p>
+</footer>
+
+<div class="modal" id="modal" hidden><button class="modal__x" type="button" aria-label="Cerrar">✕</button><video id="modal-video" controls playsinline></video></div>
+<script src="site.js"></script>
+</body>
+</html>
