@@ -6,6 +6,12 @@ const dc = document.getElementById("discord");
 if (DISCORD_URL) {
   dc.href = DISCORD_URL; dc.target = "_blank"; dc.rel = "noopener"; dc.removeAttribute("data-soon");
   dc.querySelector("span").textContent = "Únete al servidor";
+  // Enlaces extra (menú y pie): se muestran solo cuando hay enlace
+  document.querySelectorAll("[data-discord]").forEach((el) => {
+    el.hidden = false;
+    const a = el.matches("a") ? el : el.querySelector("a");
+    if (a) { a.href = DISCORD_URL; a.target = "_blank"; a.rel = "noopener"; }
+  });
 } else {
   dc.addEventListener("click", (e) => e.preventDefault());
 }
