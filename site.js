@@ -1,5 +1,5 @@
 // ---- Configuración: pon aquí el enlace del Discord cuando exista (déjalo vacío mientras tanto) ----
-const DISCORD_URL = "";
+const DISCORD_URL = "https://discord.gg/eFJdPbFxGN";
 
 // Discord
 const dc = document.getElementById("discord");

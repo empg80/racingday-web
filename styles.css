@@ -111,3 +111,8 @@ h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1
   .video-card{grid-template-columns:1fr}.section{padding:80px 0}
 }
 @media (max-width:520px){.channels{grid-template-columns:1fr}body{font-size:17px}}
+
+.ch__ico{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%}
+.nav__links a[data-discord]{display:inline-flex;align-items:center;gap:8px}
+.nav__links a[data-discord][hidden]{display:none}
+.nav__ico{width:22px;height:22px;border-radius:50%}
